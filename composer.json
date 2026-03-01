@@ -1,0 +1,17 @@
+{
+    "name": "santi/taller-php",
+    "autoload": {
+        "psr-4": {
+            "Santi\\TallerPhp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "N"
+        }
+    ],
+    "require": {
+        "dompdf/dompdf": "^3.1",
+        "symfony/mailer": "^8.0"
+    }
+}
